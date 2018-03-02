@@ -2,16 +2,12 @@
 const sampleState = {
   entities:{
     users: {1: {
-      name: "", channel_ids: [], message_ids: [], dms: [], icon: blob, status: ""
+      name: "", channel_ids: [], message_ids: [], icon: blob, status: ""
     }, 2: {...}},
 
     channels: {3: {
-      member_ids: [], message_ids: [], title: "", topic: "", purpose: "", public: true/false
+      member_ids: [], message_ids: [], title: "", isDm: true/false, public: true/false
     }, 4: {...}},
-
-    dm: {10: {
-      member_ids: [], message_ids: [], public: false
-    }, 11:{...}},
 
     message: {5: {
       channel_id: 3, user_id: 1, body: ""
