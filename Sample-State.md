@@ -10,7 +10,7 @@ const sampleState = {
     }, 4: {...}},
 
     message: {5: {
-      channel_id: 3, user_id: 1, body: ""
+      channel_id: 3, author_id: 1, body: ""
     }, 6: {...}}
   },
 
