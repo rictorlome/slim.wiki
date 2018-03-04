@@ -2,7 +2,7 @@
 
 Slim, a Slack imitation, is a chat app that allows users to make accounts and send each other messages via channels or direct messages.
 
-### 1. Hosting on Heroku (0.25 days)
+### 1. Hosting on Heroku (0.5 days)
 
 ### 2. New account creation, login, and guest/demo login (2 days)
 - Migrate users table to DB.
