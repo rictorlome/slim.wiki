@@ -42,9 +42,3 @@
       - New Channel
       - New DM
     - (BONUS) _UserInfo_
-
-
-## Session
-    - New session form
-
-## Search
