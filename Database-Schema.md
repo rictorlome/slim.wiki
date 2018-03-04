@@ -4,14 +4,14 @@
 
 | Column Name     | Data Type | Comments                   |         
 |-----------------|-----------|----------------------------|
-| id              | Integer   | not null primary key       |
+| id              | integer   | not null primary key       |
 | status | string | optional |
-| username        | String    | not null indexed unique    |
-| profile_img     | String    | optional                   |
-| password_digest | String    | not null                   |
-| session_token   | String    | not null indexed unique    |
-| created_at      | Datetime  | not null                   |
-| updated_at      | Datetime  | not null                   |
+| username        | string    | not null indexed unique    |
+| profile_img     | string    | optional                   |
+| password_digest | string    | not null                   |
+| session_token   | string    | not null indexed unique    |
+| created_at      | datetime  | not null                   |
+| updated_at      | datetime  | not null                   |
 
 
 ## channels
@@ -23,6 +23,8 @@
 | isDm | bool | not null |
 | public      | bool      | not null                            |
 | creator_id  | integer   | not null indexed foreign key        |
+| created_at      | datetime  | not null                   |
+| updated_at      | datetime  | not null                   |
 
 ## messages
 
@@ -32,6 +34,8 @@
 | body          | text      | not null                                       |
 | poster_id     | integer   | not null indexed foreign key                   |
 | channel_id  | integer   | not null indexed foreign key       |
+| created_at      | datetime  | not null                   |
+| updated_at      | datetime  | not null                   |
 
 ## participation join table
 
