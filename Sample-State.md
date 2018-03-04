@@ -16,12 +16,12 @@ const sampleState = {
 
 
   errors:{
-    login: ["Incorrect username/password combination"],
+    session: ["Invalid credentials", "Password must be more than 6 characters"],
     message: ["You message is ${...} chars too long.", "Unsupported file format"]
   },
 
   session:{
-
+    currentUser: null/{id: 1, username: ''}
   },
 
   ui:{
