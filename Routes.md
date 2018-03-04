@@ -14,7 +14,7 @@
 * `POST /api/users` on sign up
 
 ### `channels`
-* `GET /api/channels` returns all channels for channel search
+* `GET /api/channels` returns all user's channels on sign in
 * `POST /api/channels` create a new channel or dm
 
 ### `messages`
