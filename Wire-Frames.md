@@ -1,1 +1,1 @@
-Info
+![Main Window Wireframe](https://github.com/rictorlome/slim/blob/master/app/assets/images/main%20page%2002272018.png?raw=true)
